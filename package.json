@@ -1,0 +1,1 @@
+{"name":"slide-studio","private":true,"scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
